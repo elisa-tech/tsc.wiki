@@ -1,10 +1,9 @@
-Welcome to the ELISA workgroups wiki!
+Welcome to the ELISA Technical Steering Committee (TSC) wiki!
 
-This is a Work in Progress... please excuse our mess as we set up.
+The ELISA (TSC) oversees the technical community, coordinates collaboration between the Working Groups, and establishes community norms and best practices. The TSC members are elected based on contributions.   
 
-A starting point to get more information about the various working groups is the formal ELISA web presence:
-* https://elisa.tech/community/working-groups/
+**TSC Leadership**
+Chair: Philipp Ahmann, Robert Bosch GmbH
 
-The working groups will also guide to the mailing list which welcomes you to drop your questions there:
-* https://lists.elisa.tech/g/main
-
+**TSC Regular Public Meeting**
+The TSC meets virtually every other Wednesday. The bi-weekly meetings are open to all to join and collaborate. Please join the group and subscribe to the group's calendar [https://lists.elisa.tech/g/devel/calendar ](https://lists.elisa.tech/g/devel/calendar)to get the meeting details.
