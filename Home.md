@@ -1,6 +1,7 @@
 Welcome to the ELISA Technical Steering Committee (TSC) wiki!
 
-The ELISA (TSC) oversees the technical community, coordinates collaboration between the Working Groups, and establishes community norms and best practices. The TSC members are elected based on contributions.   
+**TSC Responsibilities**
+oversees the technical community, coordinates collaboration between the Working Groups, and establishes community norms and best practices. The [TSC Members](https://elisa.tech/about/tsc/) are elected based on contributions.   
 
 **TSC Leadership**
 Chair: Philipp Ahmann, Robert Bosch GmbH
