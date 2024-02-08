@@ -11,7 +11,6 @@ Welcome to the ELISA Technical Steering Committee (TSC) wiki!
 **TSC Leadership**
 
 Chair: Philipp Ahmann, Robert Bosch GmbH
-
 [TSC Members](https://elisa.tech/about/tsc/) are elected based on contributions.
 
 **TSC Regular Public Meeting**
