@@ -7,11 +7,12 @@ Welcome to the ELISA Technical Steering Committee (TSC) wiki!
 * Establishes community norms and best practices
 * Additional details please read [Charter](https://elisa.tech/wp-content/uploads/sites/75/2020/08/elisa_technical_charter_082620.pdf) 
 
-The [TSC Members](https://elisa.tech/about/tsc/) are elected based on contributions.   
-
+   
 **TSC Leadership**
 
 Chair: Philipp Ahmann, Robert Bosch GmbH
+
+[TSC Members](https://elisa.tech/about/tsc/) are elected based on contributions.
 
 **TSC Regular Public Meeting**
 
