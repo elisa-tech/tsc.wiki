@@ -33,4 +33,5 @@ Earlier meetings are available in a [google doc](https://docs.google.com/documen
 
 ## 2024 meetings
 * [07 Feb 2024](https://github.com/elisa-tech/workgroups/wiki/07-Feb-2024)
+* [21 Feb 2024](https://github.com/elisa-tech/workgroups/wiki/21-Feb-2024)
 
