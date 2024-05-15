@@ -1,0 +1,1 @@
+What is the core part of the Linux Kernel?
