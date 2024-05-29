@@ -8,8 +8,8 @@
 
 
 # How does ELISA define "core"?
-- It should run a process. Not a complete set, but a smallest, minimal thing, this is a starting point for analysis.
-- Common subsystems/drivers used by almost every use case. (things that are always there)
+- Engineering approach: It should run a process. Not a complete set, but a smallest, minimal thing, this is a starting point for analysis.
+- Democratic approach: Common subsystems/drivers used by almost every use case. (things that are always there)
 
 ## Agreed Features (one by one)
 - In the beginning it is not about the favourable feature like a specific fs, but to have a fs at all.
