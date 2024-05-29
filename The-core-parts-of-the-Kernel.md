@@ -96,6 +96,10 @@ Have a heat map on what is used.
 - **Strong encapsulation and limited interfaces** is the idea of isolation, but this will be very complicated for the kernel. This plays also into FFI.
 
 ## Further resources and links
+- Linux Features discussions: https://github.com/elisa-tech/wg-lfscs/tree/main/lfscs-meetings
+- https://github.com/elisa-tech/wg-lfscs/blob/main/lfscs-meetings/resources/20240402-LFSCS-Meeting.pdf
+  ![grafik](https://github.com/elisa-tech/tsc/assets/2428012/89c6d6fa-94d7-4282-8c09-759bf718dfde)
+
 - https://github.com/elisa-tech/wg-lfscs/blob/main/linux-responsibilites.md
 
 
