@@ -1,6 +1,6 @@
 # Motivation - Why is ELISA defining this core set? 
 - It should end in a higher quality for the kernel.
-
+- Core definition helps to set priorities. What is most important to focus on. What are configs and properties.
 
 # How do we define the way to find the core kernel?
 
@@ -9,10 +9,12 @@
 
 # How does ELISA define "core"?
 - It should run a process. Not a complete set, but a smallest, minimal thing, this is a starting point for analysis.
-- Give priority to subsystems and drivers most common to most use cases.
+- Common subsystems/drivers used by almost every use case. (things that are always there)
 
 ## Agreed Features (one by one)
 - In the beginning it is not about the favourable feature like a specific fs, but to have a fs at all.
+
+# The role of the kernel community
 
 # Appendix
 
