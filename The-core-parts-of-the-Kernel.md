@@ -1,8 +1,29 @@
 # Motivation - Why is ELISA defining this core set? 
 - It should end in a higher quality for the kernel.
+  - Improved documentation is one element to get to higher quality. Testing is another thing. 
 - Core definition helps to set priorities. What is most important to focus on. What are configs and properties.
+- Ingredients needed to define the safety case. 
+- We cannot look at the whole 
+- The goal is not that Linux is only booting, but to set subsystems needed for many use cases.
+- It is important to have the core to set the priorities where available engineering resources are best spent.
+- Extending tiny with other components it shows a methodology to enhance your system 
+
+## What is not part of the motivation?
+- Safety goals.
+- Focus on safety of the core parts initially.
 
 # How do we define the way to find the core kernel?
+- start from the tiny config and incrementally add parts.
+- check if something can be removed/disabled from tiny
+  - if you remove more the system becomes 
+  - consider that tiny is meant for desktop and devices may require different modules
+- The first starting point is most likely not enjoyable from a product perspective, but it is the foundation.
+- Collect the core set of Linux subsystems common to different use cases 
+- Priorities need to be created based
+- We do not want to focus on hardware and arch specific code in the beginning.
+  - Do not focus on ARCH.
+- Find an RFS to have a fully bootable system.
+
 
 ## Guide for others on how to define a core on your own
 
@@ -10,13 +31,38 @@
 # How does ELISA define "core"?
 - Engineering approach: It should run a process. Not a complete set, but a smallest, minimal thing, this is a starting point for analysis.
 - Democratic approach: Common subsystems/drivers used by almost every use case. (things that are always there)
+- Minimum: If you remove this feature/component/subsystem the system will not work at all (like booting)
+- It may be needed to select drivers which are never safety relevant
+- Reusability
+- Hardware agnostic components 
+
+## Type of system
+- tiny is homogenous system, so we start with this and only look into the kernel. 
+
 
 ## Agreed Features (one by one)
 - In the beginning it is not about the favourable feature like a specific fs, but to have a fs at all.
 
+# What is the safety perspective?
+- The safety depends on the use cases. This will result in different features 
+- Apply proper tagging to the different parts for integrity, safety, or not safety related
+
+# The role of the hardware
+- Define a reference "hardware" (could be also a VM like qemu)
+- Qemu is used in industry also for development of new features where physical hardware is not yet available.
+- An architecture also needs to be set when selecting qemu. Focus will be ARMv8 and x86
+
+
+## The role of the boot process as part of the core.
+- What do we need to boot. What is needed most of the time?
+
 # The role of the kernel community
 
 # Appendix
+
+## Definitions
+- What do we call a driver?
+- What is a subsystem?
 
 ## TSC Material
 
@@ -101,5 +147,7 @@ Have a heat map on what is used.
   ![grafik](https://github.com/elisa-tech/tsc/assets/2428012/89c6d6fa-94d7-4282-8c09-759bf718dfde)
 
 - https://github.com/elisa-tech/wg-lfscs/blob/main/linux-responsibilites.md
+
+- syscalls that are not optional https://tiny.wiki.kernel.org/syscalls (but a very old overview)
 
 
