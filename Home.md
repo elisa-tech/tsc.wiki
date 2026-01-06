@@ -17,4 +17,4 @@ Chair: Philipp Ahmann, Robert Bosch GmbH
 **TSC Regular Public Meeting**
 
 The TSC meets virtually every other Wednesday. The bi-weekly meetings are open to all to join and collaborate. Please join the group and subscribe to the group's calendar [https://lists.elisa.tech/g/devel/calendar ](https://lists.elisa.tech/g/devel/calendar)to get the meeting details.
-Collaborative editing of meeting minutes using Framapad: https://mensuel.framapad.org/p/elisa-tsc-minutes-a9tp?lang=en
+Collaborative editing of meeting minutes using Framapad: https://semestriel.framapad.org/p/elisa-tsc-minutes
