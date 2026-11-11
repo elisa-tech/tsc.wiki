@@ -8,7 +8,17 @@
 ### Attended this meeting
 
    * *Philipp Ahmann
-
+   * * Luigi Pellecchia
+   * Henrik Brandle
+   * Victor Lu
+   * * Pete Brink
+   * *Igor Stoppa
+   * *Gab Paoloni
+   * *Matt Webber
+   * *Anton Ivanov
+   * *Olivier Charrier
+   * *Kate Stewart
+   * *Alessandro Carminati
 
 ### Regrets
 
@@ -73,21 +83,75 @@ See: [https://elisa.tech/about/tsc/](https://elisa.tech/about/tsc/)
    * **AI:** Need to revisit mailing list subscriptions for mass messaging of seminars and other events (Weber to follow up with Min)
 
 
-### Retrospective
+### **Retrospective**
 
+   * Menti questions: [https://www.menti.com/alqgzg4g8p7t](https://www.menti.com/alqgzg4g8p7t)
+   * Menti results: [https://www.mentimeter.com/app/presentation/alx3gg4a4zq9mnvkh1vr9h2n4ep431qr](https://www.mentimeter.com/app/presentation/alx3gg4a4zq9mnvkh1vr9h2n4ep431qr)
 #### Cross-WG topics and collaboration across the ELISA project
 
+   * BASIL / SPDX / Linux kernel Requirements --> Tools WG + Safety Architecture
+   * Linux Features and Automotive just start to exchange as input from the use case towards Linux Features.
+   * Discussed for 2027: FFI argumentation, with the automotive WG use case in mind and 
 #### Areas where the TSC could provide additional support or guidance in 2027
+
+   * A structured way to encourage and enable cross group cooperation. Moderate discussions about potential benefits?
+   * Walk our repositories under ELISA and consistently have updated Readmes (even if a repo is sort of in a paused state) so new people looking through work understand the content/state
+       * Or make a org landing page that organizes the repo perspective under the wg groups
+       * Archive old repositories to give them a structure. Have a landing page in the Elisa-tech GitHub org.
+   * Can we help community or member companies to allocate support of the project? Having more member companies participating in ELISA WGs?
+   * Encourage sharing "day to day business" from the groups, not just large milestones
+   * Clarify long terms goal for the whole project
+       * Landing page on long term goal, place it also in the gold deck, ready for annual update
+       * How can WG contribute to the long term goal once the long term goal is made clear.
+       * Long term goals sounds to align with the "Big Picture" document we initiated with Philipp several years ago. There could be materials to reuse there.
+   * Provide a forum where we can advocate for best practices for safety.
+   * CRA topics --> need to see the relevant spot and give the argument where ELISA safety related activities support CRA compliance. 
+       * [https://cra-compliance.openchainproject.org/](https://cra-compliance.openchainproject.org/)
+       * ELISA work results to feed into the CRA argumentation
+       * Consider the idea of checklist already started in the past (originated within OSEP?)
+
 
 #### What worked well this year and what should be improved
 
+   * Very good result reporting from Linux Features WG by Alessandro
+   * Momentum reached for SGL and overall productive meetings in Aerospace
+   * Good seminar leadership from Aerospace
+   * London was really great, it got a lot of cross collaboration going with other OSS projects
+   * Community exchange at FOSDEM, OSS EU in Prag, London Workshop. Many hallway track discussion.
+   * Worked well: 
+       * Collaboration with SPDX for safety profile. 
+       * Incorporation of tooling (BASIL, stress-ng, ...) into ELISA missions 
+       * Aerospace: Space Grade Linux nurturing \& goals clarified
+   * Could we have "voted design sessions" as part of the workshops in 2027? Even if they are 100% virtual.
+       * Pick up important, resonating topics during the workshop and reserve special sessions on last day of the workshop (or have them virtual also)
+   * Making results visible is still an area of improvement.
+   * Linkedin posts seemed to drive more interest
+   * Improve: 
+       * Automotive working group needs crisper goals 
+       * Industrial working group to look at robotics needs to build up critical mass to form, to look at these important use cases.
+   * Talks at safety-critical software track is getting much better. Submissions have higher quality, more submissions overall, far less submissions on security in the safety track, so people start to understand the difference between safety and security. 
+   * Sort of a improvement, more a co-exist.. Not seeing virtual attendance slowing down, are there things we already have actions on that maybe need more priority so the next event is ready?
+   * Short content as fast interaction can help. E.g. clarify what the difference between safety and security is in 30 seconds.
+
+
+
+
 #### Community operations and best practices, including documentation and onboarding
 
+   * Improve GitHub README files as entry point for those interested in community.
+   * Work towards more upstream documentation so it's visible and can be found by AI when understanding problems
+   * Brief resources for people who are interested in contributing or attending are missing. I can throw the full website etc. at them, but there is no 1-pager "this is what we do, this is who is doing it"
+   * People have hard time in joining when coming in first time. Get some kind of summary helping to get people onboard. -> Having a knowledge base and an anonymous summary. Even maybe what is happening over the year. 
+   * When people join meetings first time ask them about their motivation to join ELISA and where we can help. This worked well.
+   * Improve: Have a decision tree on what is my interest, which working group will cover it. May also fit to the "overall strategy and goal of ELISA" topic from the first retro question.
 #### Events and workshops: lessons learned and opportunities for improvement
 
+   * One very good workshop, but skipped the second workshop --> Already plan for 2027 dates and location early so that people can plan
+   * Several events and community interactions beyond Linux Foundation --> Use it more strategically to grow community
+   * Some points are mentioned above
 #### Technical and strategic directions that would further advance the ELISA mission
 
-#### Other thoughts
+   * Dedicated discussion in the following TSC meetings. Fits also to the "overall goal" topic in above feedback points.
 
 
 
@@ -163,6 +227,15 @@ See: [https://elisa.tech/about/tsc/](https://elisa.tech/about/tsc/)
 ### AoB
 
    * TSC meeting schedule towards 2027
+       * Move Nov 25th (day before Thanksgiving) to Dec 2nd.
+       * Skip Dec 9th due to OSS Japan
+       * Skip Dec 23rd due to Christmas time
+       * Resume Jan 6th and expect limited participation from Italy (due to public holiday) 
+   * Annual Update in Feb 2027 -> WGs and SIGs
+       * Have it end of January or in Feb. 2 half day afternoon European time, early morning US.
+       * Potential dates: Jan 20th-21st, Feb 10th-11th, Feb 17th-18th
+           * Make sure not to conflict with seminar series.
+   * **Upcoming TSC topic: ELISA's role and play in CRA (not ELISA project being CRA compliant, but where does our work support CRA compliance of other projects)**
 
 
 ## Announcements
